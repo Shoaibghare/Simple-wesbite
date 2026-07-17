@@ -1,0 +1,68 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta name="viewport" content="with=device-width, initial-scale=1.0">
+    <title>EDUFORD - About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="sub-header">
+    <nav>
+       <a href="index.html"><img src="eduford_img/logo.png"></a> 
+        <div class="nav-links" id="navLinks">
+            <i class="fa fa-bars" onclick="hideMenu()"></i>
+
+            <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSES</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+
+            </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>About Us</h1>
+    </section>
+    <section class="about-us">
+    <div class="row">
+        <div class="about-col">
+        <h1>We are the world's largest university</h1>
+            <p>The University of Cambridge is a collegiate research university in Cambridge, United Kingdom. Founded in 1209[9] and granted a royal charter by Henry III in 1231, Cambridge is the world's third-oldest surviving university.The university grew out of an association of scholars who left the University of Oxford following the suspenidum clericorum (hanging of the scholars) in a dispute with the local townspeople.The two English ancient universities share many common features and are often jointly referred to as Oxbridge.Cambridge is ranked among the most prestigious universities in the world and currently sits as the world's second best university, and the best in Europe, according to the QS World University Rankings.According to the university, Cambridge has won more Nobel Prizes than any other institution, with 121 Nobel laureates</p>
+            <a href="" class="hero-btn red-btn" align=center>EXPLORE MORE</a>
+        </div>
+        <div class="about-col">
+        <img src="eduford_img/about.jpg">
+        </div>
+        </div>
+    </section>
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Eduford is a fast-growing software company that keeps culture and creativity at the heart of 
+        everything we do.<br> Our mission is to help students unlock their creativity and build exceptional 
+        content using our uniquely powerful platform and <br>our educational resources and our tirelessly 
+        helpful support .</p>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <a href="https://www.instagram.com/mr_anonymous._/"><i class="fa fa-instagram"></i></a>
+            <i class="fa fa-linkedin"></i>
+        </div>
+        <p>Made with REF by SHOAIB GHARE</p>
+    </section>
+    <script>
+    var navLinks = document.getElementById("navLinks");
+    function showMenu(){
+        navLinks.style.right = "0px";
+    }
+     function hideMenu(){
+        navLinks.style.right = "-200px";
+     }
+    </script>
+</body>
+</html>
